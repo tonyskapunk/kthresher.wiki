@@ -371,7 +371,6 @@ The art was created by `Carlos Garcia <http://carlosgarcia.site>`__ <hellyeahdes
 +---------------------------------------------------------------+-----------------------------------------------------------------+
 |                                                               |                                                                 |
 | .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png      |  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png |
-|    :scale: 20%                                                |     :scale: 20%                                                 |
 +---------------------------------------------------------------+-----------------------------------------------------------------+
 |                                                               |                                                                 |
 | .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png | .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png   |
