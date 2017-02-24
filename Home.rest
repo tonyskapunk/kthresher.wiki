@@ -1,5 +1,4 @@
-.. image:: ./img/kthresher.png
-
+.. image:: img/kthresher.png
 
 kthresher
 =========
