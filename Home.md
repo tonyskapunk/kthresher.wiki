@@ -1,7 +1,7 @@
+[[img/kthesher.png]]
+
 kthresher
 =========
-
-[[img/kthesher.png]]
 
 Tool to remove unused kernels that were installed automatically in Debian/Ubuntu.
 
