@@ -369,7 +369,7 @@ Logos
 The art was created by "Carlos Garcia" <hellyeahdesign AT gmail DOT com> and released under CC BY-SA 4.0
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png
-   :scale: 15%
+   :height: 100px
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png
    :scale: 15%
