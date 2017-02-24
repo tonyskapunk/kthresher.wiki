@@ -368,17 +368,14 @@ Logos
 
 The art was created by `Carlos Garcia <http://carlosgarcia.site>`__ <hellyeahdesign AT gmail DOT com> and released under CC BY-SA 4.0
 
-+-----------------------------------------------------------+-----------------------------------------------------------------+
-|                                                           |                                                                 |
-|  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png |  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png |
-|     :scale: 20%                                           |     :scale: 20%                                                 |
-+-----------------------------------------------------------+-----------------------------------------------------------------+
-
-.. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png
-   :width: 40pt
-
-.. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png
-   :width: 40pt
++---------------------------------------------------------------+-----------------------------------------------------------------+
+|                                                               |                                                                 |
+| .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png      |  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png |
+|    :scale: 20%                                                |     :scale: 20%                                                 |
++---------------------------------------------------------------+-----------------------------------------------------------------+
+|                                                               |                                                                 |
+| .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png | .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png   |
++---------------------------------------------------------------+-----------------------------------------------------------------+
 
 .. image:: https://i.creativecommons.org/l/by-sa/4.0/88x31.png
    :target: http://creativecommons.org/licenses/by-sa/4.0/
