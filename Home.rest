@@ -367,22 +367,22 @@ Logos
 ----
 
 The art was created by "Carlos Garcia" <hellyeahdesign AT gmail DOT com> and released under CC BY-SA 4.0
+.. image:: https://i.creativecommons.org/l/by-sa/4.0/88x31.png
+   :target: http://creativecommons.org/licenses/by-sa/4.0/
+   :alt: Creative Commons License"
+
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png
-   :width: 25%
+   :width: 10%
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png
-   :width: 25%
+   :width: 10%
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png
-   :width: 25%
+   :width: 10%
 
 .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png
-   :width: 25%
-
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">
-<img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" />
-</a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+   :width: 10%
 
 -----
 
