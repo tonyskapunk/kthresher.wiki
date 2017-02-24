@@ -368,14 +368,14 @@ Logos
 
 The art was created by `Carlos Garcia <http://carlosgarcia.site>`__ <hellyeahdesign AT gmail DOT com> and released under CC BY-SA 4.0
 
-.. container:: logos
-  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png
+.. figure:: /tonyskapunk/kthresher/wiki/img/kthresher.png
+   :scale: 25%
 
-  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png
+.. image:: /tonyskapunk/kthresher/wiki/img/kthresher_horiz.png
 
-  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png
+.. image:: /tonyskapunk/kthresher/wiki/img/kthresher_circ.png
 
-  .. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png
+.. image:: /tonyskapunk/kthresher/wiki/img/kthresher_half.png
 
 .. image:: https://i.creativecommons.org/l/by-sa/4.0/88x31.png
    :target: http://creativecommons.org/licenses/by-sa/4.0/
