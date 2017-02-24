@@ -1,4 +1,4 @@
-.. image:: img/kthresher.png
+.. image:: /tonyskapunk/kthresher/wiki/img/kthresher.png
 
 kthresher
 =========
